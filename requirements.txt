@@ -1,0 +1,8 @@
+openai
+neo4j
+networkx
+matplotlib
+chromadb
+sentence-transformers
+pandas
+jupyter

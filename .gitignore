@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environment / Secrets
+.env
+.env.*
+*.key
+
+# Output files (chụp màn hình riêng để nộp)
+knowledge_graph.png
+cost_analysis.png
+
+# Neo4j local data
+neo4j_data/
+neo4j/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
