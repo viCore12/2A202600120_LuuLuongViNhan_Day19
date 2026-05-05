@@ -2,9 +2,8 @@
 
 | Thông tin | Chi tiết |
 |---|---|
-| **Họ và tên** | Lưu Lượng Vĩ Nhân |
+| **Họ và tên** | Lưu Lượng Vi Nhân |
 | **MSSV** | 2A202600120 |
-| **Môn học** | Trí tuệ nhân tạo / AI Engineering |
 | **Ngày thực hiện** | 05/05/2026 |
 
 ---
