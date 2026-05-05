@@ -124,62 +124,60 @@ Tổng ~1.200 từ. Mỗi đoạn chứa thông tin về: người sáng lập, 
 
 ## 5. Kết quả Benchmark (20 câu hỏi)
 
-> *(Điền sau khi chạy notebook)*
+> *Chạy thực tế ngày 05/05/2026 — gpt-4o-mini (entity extraction) + gpt-4o (answering)*
 
 ### 5.1. Bảng so sánh
 
 | No | Câu hỏi | Expected | Flat RAG | GraphRAG | Flat ✓ | Graph ✓ |
 |---|---|---|---|---|---|---|
-| 1 | Who is the CEO of the company that acquired GitHub? | Satya Nadella | | | | |
-| 2 | Which company invested in OpenAI and what AI assistant did they release? | Microsoft / Copilot | | | | |
-| 3 | Elon Musk is CEO of Tesla. What AI company did he co-found? | OpenAI | | | | |
-| 4 | Which company owns DeepMind and who is CEO? | Google / Sundar Pichai | | | | |
-| 5 | Whose GPUs train OpenAI models? | NVIDIA H100/A100 | | | | |
-| 6 | What messaging app was acquired by the company that owns Instagram? | WhatsApp (Meta) | | | | |
-| 7 | Who founded Google and who is the current CEO? | Page & Brin / Pichai | | | | |
-| 8 | What cloud platform does the company that invested in OpenAI operate? | Microsoft Azure | | | | |
-| 9 | What supercomputer did Tesla build for AI training? | Dojo | | | | |
-| 10 | Which company developed the M1 chip and who is CEO? | Apple / Tim Cook | | | | |
-| 11 | What video platform is owned by the company that owns DeepMind? | YouTube (Google) | | | | |
-| 12 | Which AI company released the open-source LLaMA model? | Meta | | | | |
-| 13 | What parallel computing framework was created by the GPU company? | NVIDIA CUDA | | | | |
-| 14 | Who is CEO of Amazon and what cloud service do they operate? | Andy Jassy / AWS | | | | |
-| 15 | What ARM chip did the company founded by Steve Jobs create? | Apple M1 | | | | |
-| 16 | What networking platform is owned by the company that acquired GitHub? | LinkedIn (Microsoft) | | | | |
-| 17 | Which phone maker partnered with Google for Google Assistant? | Samsung | | | | |
-| 18 | What voice assistant was created by the company that founded AWS? | Alexa (Amazon) | | | | |
-| 19 | Who leads the company that makes Galaxy phones and supplies chips to NVIDIA? | Lee Jae-yong / Samsung | | | | |
-| 20 | What OLED manufacturer also produces chips for NVIDIA via its foundry? | Samsung | | | | |
-| | **TỔNG** | | | | **/20** | **/20** |
+| 1 | Who is the CEO of the company that acquired GitHub? | Satya Nadella | Insufficient information. | **Satya Nadella** | ✗ | ✓ |
+| 2 | Which company invested in OpenAI and what AI assistant did they release? | Microsoft / Copilot | Microsoft invested in OpenAI and released Microsoft Copilot. | Microsoft invested in OpenAI and released Microsoft Copilot. | ✓ | ✓ |
+| 3 | Elon Musk is CEO of Tesla. What AI company did he co-found? | OpenAI | OpenAI | OpenAI | ✓ | ✓ |
+| 4 | Which company owns DeepMind and who is CEO? | Google / Sundar Pichai | Google owns DeepMind, CEO is Sundar Pichai. | Google owns DeepMind, CEO is Sundar Pichai. | ✓ | ✓ |
+| 5 | Whose GPUs train OpenAI models? | NVIDIA H100/A100 | NVIDIA's GPU hardware is primarily used. | NVIDIA GPUs | ✓ | ✓ |
+| 6 | What messaging app was acquired by the company that owns Instagram? | WhatsApp (Meta) | WhatsApp | WhatsApp | ✓ | ✓ |
+| 7 | Who founded Google and who is the current CEO? | Page & Brin / Pichai | Larry Page and Sergey Brin; Sundar Pichai is CEO. | Sergey Brin and Larry Page; Sundar Pichai is CEO. | ✓ | ✓ |
+| 8 | What cloud platform does the company that invested in OpenAI operate? | Microsoft Azure | **Microsoft Azure** | Insufficient information. | ✓ | ✗ |
+| 9 | What supercomputer did Tesla build for AI training? | Dojo | Dojo supercomputer | Dojo supercomputer | ✓ | ✓ |
+| 10 | Which company developed the M1 chip and who is CEO? | Apple / Tim Cook | Insufficient information. | **Apple developed M1; Tim Cook is CEO.** | ✗ | ✓ |
+| 11 | What video platform is owned by the company that owns DeepMind? | YouTube (Google) | YouTube | YouTube | ✓ | ✓ |
+| 12 | Which AI company released the open-source LLaMA model? | Meta | **Meta** | Insufficient information. | ✓ | ✗ |
+| 13 | What parallel computing framework was created by the GPU company? | NVIDIA CUDA | CUDA | CUDA | ✓ | ✓ |
+| 14 | Who is CEO of Amazon and what cloud service do they operate? | Andy Jassy / AWS | Andy Jassy; AWS | Andy Jassy; AWS | ✓ | ✓ |
+| 15 | What ARM chip did the company founded by Steve Jobs create? | Apple M1 | M1 chip | M1 chip | ✓ | ✓ |
+| 16 | What networking platform is owned by the company that acquired GitHub? | LinkedIn (Microsoft) | LinkedIn | LinkedIn | ✓ | ✓ |
+| 17 | Which phone maker partnered with Google for Google Assistant? | Samsung | Samsung | Samsung | ✓ | ✓ |
+| 18 | What voice assistant was created by the company that founded AWS? | Alexa (Amazon) | Alexa | Alexa | ✓ | ✓ |
+| 19 | Who leads the company that makes Galaxy phones and supplies chips to NVIDIA? | Lee Jae-yong / Samsung | Insufficient information. | Insufficient information. | ✗ | ✗ |
+| 20 | What OLED manufacturer also produces chips for NVIDIA via its foundry? | Samsung | **Samsung** | Insufficient information. | ✓ | ✗ |
+| | **TỔNG** | | | | **17/20** | **16/20** |
 
-### 5.2. Trường hợp Flat RAG ảo giác nhưng GraphRAG đúng
+### 5.2. Trường hợp điển hình — so sánh hai hệ thống
 
-*(Ghi lại tối thiểu 3 trường hợp sau khi chạy)*
-
-| Câu hỏi | Flat RAG (sai) | GraphRAG (đúng) | Lý do |
-|---|---|---|---|
-| | | | |
-| | | | |
-| | | | |
+| # | Câu hỏi | Flat RAG | GraphRAG | Nhận xét |
+|---|---|---|---|---|
+| Q1 | CEO của công ty mua GitHub? | ✗ "Insufficient information" | ✓ "Satya Nadella" | Graph nối `GitHub ← ACQUIRED_BY → Microsoft → CEO_OF → Satya Nadella` qua 2-hop; Flat RAG không tìm được chunk chứa đủ cả hai sự kiện. |
+| Q10 | Ai phát triển M1 chip và CEO là ai? | ✗ "Insufficient information" | ✓ "Apple / Tim Cook" | Graph kết hợp quan hệ `DEVELOPED_BY` + `CEO_OF` trong một traversal; vector search không nối được hai câu trong corpus. |
+| Q8 | Cloud platform của công ty đầu tư OpenAI? | ✓ "Microsoft Azure" | ✗ "Insufficient information" | Graph thiếu cạnh `Microsoft → OPERATES → Azure` (gpt-4o-mini extraction bỏ sót); Flat RAG tìm được đoạn văn nhắc đến Azure trực tiếp. |
 
 ---
 
 ## 6. Phân tích Chi phí
 
-> *(Điền sau khi chạy notebook)*
+> *Số liệu thực tế từ lần chạy ngày 05/05/2026*
 
 | Phase | Model | Input tokens | Output tokens | Cost (USD) | Time |
 |---|---|---|---|---|---|
-| Indexing | gpt-4o-mini | | | | |
-| Flat RAG (20q) | gpt-4o | | | | |
-| GraphRAG (20q) | gpt-4o | | | | |
-| **Tổng** | | | | | |
+| Indexing (10 docs) | gpt-4o-mini | 2,116 | 3,689 | $0.0025 | 68.4s |
+| Flat RAG (20 queries) | gpt-4o | 1,995 | 123 | $0.0118 | 17.9s (avg 0.90s/q) |
+| GraphRAG (20 queries) | gpt-4o | 10,864 | 333 | $0.0593 | 33.2s (avg 1.66s/q) |
+| **Tổng** | | **14,975** | **4,145** | **$0.0737** | **~119s** |
 
 ### Nhận xét chi phí:
 
-- GraphRAG tốn **nhiều/ít hơn** Flat RAG vì: *(điền)*
-- Indexing phase chiếm **X%** tổng chi phí vì: *(điền)*
-- Trade-off giữa chi phí và độ chính xác: *(điền)*
+- **GraphRAG tốn hơn Flat RAG ~5× về query cost** ($0.0593 vs $0.0118): mỗi GraphRAG query cần 2 lần gọi API (entity extraction bằng gpt-4o-mini + answering bằng gpt-4o), và context từ 2-hop graph thường dài hơn context từ Flat RAG (nhiều triples hơn 5 chunks văn bản).
+- **Indexing chiếm chỉ 3.4% tổng chi phí** ($0.0025 / $0.0737): extraction bằng gpt-4o-mini rất rẻ. Chi phí này là **one-time** — graph build xong không cần extraction lại, chỉ query.
+- **Trade-off:** GraphRAG đắt hơn và chậm hơn (1.66s vs 0.90s/query) nhưng xử lý tốt hơn các câu hỏi multi-hop cần nối nhiều thực thể (Q1, Q10). Flat RAG nhanh và rẻ hơn, phù hợp với câu hỏi tìm kiếm trực tiếp trong văn bản. Trong corpus nhỏ (10 docs), cả hai cho accuracy tương đương (17/20 vs 16/20); với corpus lớn, lợi thế của GraphRAG sẽ rõ hơn.
 
 ---
 
